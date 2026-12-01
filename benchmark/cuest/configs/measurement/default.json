@@ -1,0 +1,7 @@
+{
+  "repeat": 10,
+  "warmup": 3,
+  "atol": 1e-7,
+  "rtol": 1e-6,
+  "timeout_seconds": 1800
+}

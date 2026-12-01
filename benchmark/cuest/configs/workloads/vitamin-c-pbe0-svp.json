@@ -1,0 +1,1 @@
+{"id":"vitamin_c-pbe0-def2-svp","case":"vitamin_c","method":"pbe0","basis":"def2-svp","pcm":false,"gradient":true,"operators":["overlap","hcore","j","k","jk","gradient","xc"]}

@@ -1,0 +1,30 @@
+{
+  "description": "cuEST minus native, identical saved native density and MO state",
+  "terms": {
+    "h": {
+      "max_abs": 7.433100620346522e-06,
+      "density_contraction": 6.713978365029313e-07
+    },
+    "t": {
+      "max_abs": 3.039088078415908e-13,
+      "density_contraction": -6.099390477172534e-14
+    },
+    "v": {
+      "max_abs": 2.993161274389422e-13,
+      "density_contraction": 2.92302823018417e-13
+    },
+    "ecp": {
+      "max_abs": 7.433099085574213e-06,
+      "density_contraction": 6.713952405801323e-07
+    },
+    "j": {
+      "max_abs": 3.566924533515703e-12,
+      "density_contraction": 1.2449132723172429e-11
+    },
+    "k": {
+      "max_abs": 2.41140440948584e-13,
+      "density_contraction": 1.3153716388580462e-12
+    }
+  },
+  "hf_energy_difference_from_terms": 6.714037322263832e-07
+}

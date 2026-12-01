@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "measurement": "../measurement/default.json",
+  "backends": ["gpu4pyscf", "cuest"],
+  "trace_cuest": true,
+  "workloads": ["../workloads/water-hf-svp.json", "../workloads/ethanol-hf-svp.json", "../workloads/benzene-pbe0-svp.json"],
+  "optimizations": []
+}

@@ -1,0 +1,1 @@
+{"id":"water-pbe0-def2-svp-pcm","case":"water","method":"pbe0","basis":"def2-svp","pcm":true,"gradient":true,"operators":["overlap","hcore","j","k","jk","gradient","xc","pcm"]}

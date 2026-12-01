@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "measurement": "../measurement/default.json",
+  "backends": ["gpu4pyscf", "cuest"],
+  "trace_cuest": true,
+  "workloads": [
+    "../workloads/water-hf-svp.json", "../workloads/water-hf-tzvp.json",
+    "../workloads/ethanol-hf-svp.json", "../workloads/ethanol-hf-tzvp.json",
+    "../workloads/benzene-pbe0-svp.json", "../workloads/benzene-pbe0-tzvp.json",
+    "../workloads/water-pbe0-pcm-svp.json", "../workloads/water-pbe0-pcm-tzvp.json",
+    "../workloads/hi-hf-ecp-svp.json", "../workloads/hi-hf-ecp-tzvp.json",
+    "../workloads/vitamin-c-pbe0-svp.json", "../workloads/tamoxifen-pbe0-svp.json"
+  ],
+  "optimizations": [{"id":"water-optimization","case":"water","method":"pbe0","basis":"def2-svp","backend":"cuest","maxsteps":20}]
+}

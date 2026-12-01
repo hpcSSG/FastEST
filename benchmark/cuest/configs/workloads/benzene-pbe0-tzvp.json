@@ -1,0 +1,1 @@
+{"id":"benzene-pbe0-def2-tzvp","case":"benzene","method":"pbe0","basis":"def2-tzvp","pcm":false,"gradient":true,"operators":["overlap","hcore","j","k","jk","gradient","xc"]}

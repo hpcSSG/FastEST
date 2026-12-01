@@ -1,0 +1,194 @@
+[
+  {
+    "case": "benzene-pbe0-def2-svp-gpu4pyscf",
+    "passed": true,
+    "energy": {
+      "passed": true,
+      "max_abs": 8.537881512893364e-11,
+      "atol": 1e-07,
+      "rtol": 0
+    },
+    "gradient": {
+      "passed": true,
+      "max_abs": 1.1536428701219847e-08,
+      "atol": 1e-06,
+      "rtol": 0
+    }
+  },
+  {
+    "case": "benzene-pbe0-def2-tzvp-gpu4pyscf",
+    "passed": true,
+    "energy": {
+      "passed": true,
+      "max_abs": 5.9685589803848416e-12,
+      "atol": 1e-07,
+      "rtol": 0
+    },
+    "gradient": {
+      "passed": true,
+      "max_abs": 1.2509315538977717e-07,
+      "atol": 1e-06,
+      "rtol": 0
+    }
+  },
+  {
+    "case": "ethanol-hf-def2-svp-gpu4pyscf",
+    "passed": true,
+    "energy": {
+      "passed": true,
+      "max_abs": 5.9117155615240335e-12,
+      "atol": 1e-07,
+      "rtol": 0
+    },
+    "gradient": {
+      "passed": true,
+      "max_abs": 4.049205415412871e-12,
+      "atol": 1e-06,
+      "rtol": 0
+    }
+  },
+  {
+    "case": "ethanol-hf-def2-tzvp-gpu4pyscf",
+    "passed": true,
+    "energy": {
+      "passed": true,
+      "max_abs": 3.581135388230905e-12,
+      "atol": 1e-07,
+      "rtol": 0
+    },
+    "gradient": {
+      "passed": true,
+      "max_abs": 2.5758506438933182e-11,
+      "atol": 1e-06,
+      "rtol": 0
+    }
+  },
+  {
+    "case": "hi-hf-def2-svp-gpu4pyscf",
+    "passed": true,
+    "energy": {
+      "passed": true,
+      "max_abs": 4.588969204633031e-09,
+      "atol": 1e-07,
+      "rtol": 0
+    },
+    "gradient": {
+      "passed": true,
+      "max_abs": 6.0822458181064576e-12,
+      "atol": 1e-06,
+      "rtol": 0
+    }
+  },
+  {
+    "case": "hi-hf-def2-tzvp-gpu4pyscf",
+    "passed": false,
+    "energy": {
+      "passed": false,
+      "max_abs": 6.713999596286158e-07,
+      "atol": 1e-07,
+      "rtol": 0
+    },
+    "gradient": {
+      "passed": true,
+      "max_abs": 2.298815804380183e-09,
+      "atol": 1e-06,
+      "rtol": 0
+    }
+  },
+  {
+    "case": "tamoxifen-pbe0-def2-svp-gpu4pyscf",
+    "passed": true,
+    "energy": {
+      "passed": true,
+      "max_abs": 2.3637767299078405e-09,
+      "atol": 1e-07,
+      "rtol": 0
+    },
+    "gradient": {
+      "passed": true,
+      "max_abs": 3.9396180895323596e-07,
+      "atol": 1e-06,
+      "rtol": 0
+    }
+  },
+  {
+    "case": "vitamin_c-pbe0-def2-svp-gpu4pyscf",
+    "passed": true,
+    "energy": {
+      "passed": true,
+      "max_abs": 1.1186784831807017e-10,
+      "atol": 1e-07,
+      "rtol": 0
+    },
+    "gradient": {
+      "passed": true,
+      "max_abs": 8.777811508764444e-07,
+      "atol": 1e-06,
+      "rtol": 0
+    }
+  },
+  {
+    "case": "water-hf-def2-svp-gpu4pyscf",
+    "passed": true,
+    "energy": {
+      "passed": true,
+      "max_abs": 4.646949491871055e-12,
+      "atol": 1e-07,
+      "rtol": 0
+    },
+    "gradient": {
+      "passed": true,
+      "max_abs": 9.992007221626409e-13,
+      "atol": 1e-06,
+      "rtol": 0
+    }
+  },
+  {
+    "case": "water-hf-def2-tzvp-gpu4pyscf",
+    "passed": true,
+    "energy": {
+      "passed": true,
+      "max_abs": 1.8616219676914625e-12,
+      "atol": 1e-07,
+      "rtol": 0
+    },
+    "gradient": {
+      "passed": true,
+      "max_abs": 1.0471623568264476e-12,
+      "atol": 1e-06,
+      "rtol": 0
+    }
+  },
+  {
+    "case": "water-pbe0-def2-svp-pcm-gpu4pyscf",
+    "passed": true,
+    "energy": {
+      "passed": true,
+      "max_abs": 8.981260180007666e-12,
+      "atol": 1e-07,
+      "rtol": 0
+    },
+    "gradient": {
+      "passed": true,
+      "max_abs": 4.976022454326878e-08,
+      "atol": 1e-06,
+      "rtol": 0
+    }
+  },
+  {
+    "case": "water-pbe0-def2-tzvp-pcm-gpu4pyscf",
+    "passed": true,
+    "energy": {
+      "passed": true,
+      "max_abs": 5.4427573559223674e-12,
+      "atol": 1e-07,
+      "rtol": 0
+    },
+    "gradient": {
+      "passed": true,
+      "max_abs": 3.906163599937118e-07,
+      "atol": 1e-06,
+      "rtol": 0
+    }
+  }
+]

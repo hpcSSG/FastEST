@@ -1,0 +1,1 @@
+{"id":"ethanol-hf-def2-svp","case":"ethanol","method":"hf","basis":"def2-svp","pcm":false,"gradient":true,"operators":["overlap","hcore","j","k","jk","gradient"]}

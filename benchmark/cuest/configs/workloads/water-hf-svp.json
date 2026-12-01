@@ -1,0 +1,1 @@
+{"id":"water-hf-def2-svp","case":"water","method":"hf","basis":"def2-svp","pcm":false,"gradient":true,"operators":["overlap","hcore","j","k","jk","gradient"]}
